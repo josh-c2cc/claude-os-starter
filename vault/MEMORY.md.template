@@ -1,0 +1,15 @@
+# MEMORY.md — auto-loaded memory index
+
+> Rename to `MEMORY.md` at your vault root (`$CLAUDE_VAULT/MEMORY.md`). This file is
+> loaded into every session automatically, so keep it to **one line per memory** — a
+> title, a link, and a hook. Never put memory *content* here; that lives in
+> `memory/<slug>.md`. See `vault/README.md` for the full architecture.
+
+One line per memory, newest-or-most-relevant first:
+
+`- [Title](slug.md): one-line hook used to decide relevance during recall`
+
+<!-- Examples (delete these once you add real entries):
+- [editor-preference](editor-preference.md): prefers terse responses, no trailing summaries
+- [deploy-target](deploy-target.md): production deploys go to us-east; ask before pushing to main
+-->

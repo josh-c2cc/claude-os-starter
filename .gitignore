@@ -1,0 +1,15 @@
+# --- This is the PRIVATE build workspace ---
+# The internal design spec (docs/specs/) IS tracked here for history.
+# The PUBLIC repo is produced separately and clean — docs/specs/ and everything
+# below must never reach the public publish tree (enforced by the release gate).
+
+# Secrets / runtime / machine-specific — never commit, even privately
+.env
+.env.*
+*.credentials.json
+.credentials.json
+*.key
+*.pem
+**/auth.json
+*.log
+.DS_Store
